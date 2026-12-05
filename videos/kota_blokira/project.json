@@ -1,0 +1,49 @@
+{
+  "title": "Kota Blokira: Jeda Dulu, Baru Klik",
+  "slug": "kota_blokira",
+  "language": "id",
+  "duration_seconds": 120,
+  "aspect_ratio": "9:16",
+  "format": "Roblox-style 3D educational short",
+  "topic": [
+    "deepfake awareness",
+    "health-claim verification",
+    "safe online transactions"
+  ],
+  "mnemonic": {
+    "J": "Jeda",
+    "E": "Amati",
+    "D": "Dobel-cek",
+    "A": "Aman bertransaksi"
+  },
+  "characters": [
+    "Dika",
+    "Nenek Rosa",
+    "Sari",
+    "Raka",
+    "Wali Kota palsu (fictional)"
+  ],
+  "production": {
+    "voice_language": "id",
+    "transcription_language": "id",
+    "word_timed_shots": true,
+    "captions": "one word at a time",
+    "music_ducking": true,
+    "render_status": "not_rendered",
+    "external_dependencies": [
+      "Flashloop voice and image generation",
+      "Local Blender 5.x",
+      "Python environment from Roblox Story Kit",
+      "FFmpeg"
+    ]
+  },
+  "end_card": {
+    "show_mnemonic": true,
+    "reporting_channels_to_verify": [
+      "OJK 157",
+      "CekRekening",
+      "Aduan Konten"
+    ],
+    "urls_verified": false
+  }
+}
